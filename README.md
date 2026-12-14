@@ -12,6 +12,8 @@
 | [Store](./Store) | 가게 등록 · 예약 · 리뷰 서비스 | Spring Boot 3 · JPA · MySQL · JWT · Swagger |
 | [Commerce](./Commerce) | 셀러와 구매자를 잇는 커머스 API(회원 · 장바구니 · 주문, 멀티 모듈) | Spring Boot · JPA · QueryDSL · MySQL · Redis · OpenFeign · Mailgun |
 | [fastlms](./fastlms) | 학습 관리 시스템(강의 개설 · 수강 신청 · 메일 인증) | Spring Boot 2.5 · Thymeleaf · MyBatis · MariaDB · Spring Security |
+| [wifiService](./wifiService) | 서울시 공공 와이파이 위치 조회 웹 앱(Open API 저장 · 가까운 순 조회 · 북마크) | JSP · Servlet · JDBC · MySQL · OkHttp · Gson |
+| [fintech](./fintech) | 대출 신청 · 심사 결과 API, 심사 요청을 Kafka로 넘기는 멀티 모듈 | Kotlin · Spring Boot 2.6 · JPA · MySQL · Redis · Kafka · Nginx · Docker |
 | [Recruitment](./Recruitment) | 채용 공고 · 이력서 · 지원 API | Spring Boot 3.4 · JPA · H2 |
 
 ## MSA
